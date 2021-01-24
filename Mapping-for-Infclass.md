@@ -9,11 +9,11 @@
 
 ### How to decorate infclass zones?
 
-Create a new map group (it makes sense to use a special group for that; consider it as a convention). On the left bottom panel: `Background Layers` -> `Add background group`. Name the group "infc_objects" (a convention).
+Create a new map group (it makes sense to use a special group for that; consider it as a convention). On the left bottom panel: `Background Layers` -> `Add background group`. Name the group "infclass_objects" (a convention).
 
 #### Bonus zone
 
-1. `Add Object Layer` to the zones group ("infc_objects")
+1. `Add Object Layer` to the zones group ("infclass_objects")
 
 2. Select the new layer
 
